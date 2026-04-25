@@ -1,0 +1,127 @@
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+		}
+	},
+	"pages": [{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "ホームページ",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "ログイン"
+			}
+		},
+		{
+			"path": "pages/reg/reg",
+			"style": {
+				"navigationBarTitleText": "新規登録"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "マイページ"
+			}
+		},
+		{
+			"path": "pages/order/order",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "注文"
+			}
+		},
+		{
+			"path": "pages/detail/detail",
+			"style": {
+				"navigationBarTitleText": "詳細"
+			}
+		},
+		{
+			"path": "pages/submit/submit",
+			"style": {
+				"navigationBarTitleText": "送信"
+			}
+		},
+		{
+			"path": "pages/submit/success",
+			"style": {
+				"navigationBarTitleText": "注文完了"
+			}
+		},
+		{
+			"path": "pages/address/address",
+			"style": {
+				"navigationBarTitleText": "届け先管理"
+			}
+		},
+		{
+			"path": "pages/addOrEditAddress/addOrEditAddress",
+			"style": {
+				"navigationBarTitleText": "届け先追加/変更"
+			}
+		},
+		{
+			"path": "pages/remark/remark",
+			"style": {
+				"navigationBarTitleText": "備考"
+			}
+		},
+		{
+			"path": "pages/pay/pay",
+			"style": {
+				"navigationBarTitleText": "支払い"
+			}
+		},
+		{
+			"path": "pages/orderDetail/orderDetail",
+			"style": {
+				"navigationBarTitleText": "注文詳細"
+			}
+		},
+		{
+			"path": "pages/history/history",
+			"style": {
+				"navigationBarTitleText": "注文履歴"
+			}
+		},
+		{
+			"path": "pages/updateMy/updateMy",
+			"style": {
+				"navigationBarTitleText": "個人情報変更"
+			}
+		}
+	],
+	// 设置 TabBar
+	"tabBar": {
+		"color": "#0E804D",
+		"selectedColor": "#fff",
+		"backgroundColor": "#19be71",
+		"borderStyle": "white",
+		"list": [{
+				"text": "ホームページ",
+				"pagePath": "pages/index/index",
+				"iconPath": "/src/static/tabs/home_default.png",
+				"selectedIconPath": "/src/static/tabs/home_selected.png"
+			},
+			{
+				"text": "マイページ",
+				"pagePath": "pages/my/my",
+				"iconPath": "/src/static/tabs/user_default.png",
+				"selectedIconPath": "/src/static/tabs/user_selected.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#19be71",
+		"backgroundColor": "#F8F8F8"
+	}
+}

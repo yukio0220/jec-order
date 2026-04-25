@@ -1,0 +1,79 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5074469 */
+  src: url('iconfont.woff2?t=1764132767758') format('woff2'),
+       url('iconfont.woff?t=1764132767758') format('woff'),
+       url('iconfont.ttf?t=1764132767758') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-back:before {
+  content: "\ea45";
+}
+
+.icon-delete:before {
+  content: "\ea46";
+}
+
+.icon-edit:before {
+  content: "\ea48";
+}
+
+.icon-finance:before {
+  content: "\ea65";
+}
+
+.icon-shopping-cart-one:before {
+  content: "\ea67";
+}
+
+.icon-add-one:before {
+  content: "\ea7c";
+}
+
+.icon-close:before {
+  content: "\ea7d";
+}
+
+.icon-check-one:before {
+  content: "\ea7e";
+}
+
+.icon-success:before {
+  content: "\ea7f";
+}
+
+.icon-home:before {
+  content: "\ea8c";
+}
+
+.icon-shop:before {
+  content: "\ea9b";
+}
+
+.icon-right:before {
+  content: "\eaa2";
+}
+
+.icon-phone-telephone:before {
+  content: "\eaa8";
+}
+
+.icon-local:before {
+  content: "\eaae";
+}
+
+.icon-history:before {
+  content: "\ead4";
+}
+
+.icon-user:before {
+  content: "\eb30";
+}
+
